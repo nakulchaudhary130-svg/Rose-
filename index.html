@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rose Day QR</title>
+
+<style>
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+  font-family: Arial, sans-serif;
+}
+
+.qr-container {
+  background: white;
+  padding: 25px;
+  border-radius: 20px;
+  box-shadow: 0 0 30px rgba(0,0,0,0.2);
+  text-align: center;
+  animation: float 2s ease-in-out infinite;
+}
+
+.qr-container h2 {
+  color: #e63946;
+}
+
+.qr-container img {
+  width: 220px;
+  height: 220px;
+}
+
+/* Floating animation */
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-12px); }
+  100% { transform: translateY(0px); }
+}
+</style>
+
+</head>
+<body>
+
+<div class="qr-container">
+  <h2>🌹 Happy Rose Day 🌹</h2>
+
+  <!-- Live QR Code -->
+  <img src="https://api.qrserver.com/v1/create-qr-code/?size=220x220&data=https://q.me-qr.com/ykqu1onv" alt="QR Code">
+
+  <p>Scan Me ❤️</p>
+</div>
+
+</body>
+</html>
